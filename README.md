@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3467-transform-array-by-parity](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3467-transform-array-by-parity) |
 | [3477-fruits-into-baskets-ii](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3477-fruits-into-baskets-ii) |
 | [3479-fruits-into-baskets-iii](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3479-fruits-into-baskets-iii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Greedy
 |  |
 | ------- |
@@ -489,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3028-ant-on-the-boundary](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3028-ant-on-the-boundary) |
 | [3356-zero-array-transformation-ii](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3356-zero-array-transformation-ii) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -632,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/Ronak-star/LeetCode-Problems/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3202-find-the-maximum-length-of-valid-subsequence-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -1017,4 +1020,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/Ronak-star/LeetCode-Problems/tree/master/1233-remove-sub-folders-from-the-filesystem) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ronak-star/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
